@@ -1,0 +1,1 @@
+{"version":3,"sources":["layout/header.scss","layout/header.css"],"names":[],"mappings":"AAAA,OACI,YAAA,CACA,qBAAA,CACA,gBCEJ","file":"header.css","sourcesContent":[".barra {\r\n    display: flex;\r\n    flex-direction: column;\r\n    padding-top: 3rem;\r\n    @inc\r\n}",".barra {\n  display: flex;\n  flex-direction: column;\n  padding-top: 3rem;\n  @inc;\n}"]}

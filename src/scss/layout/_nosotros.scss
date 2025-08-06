@@ -1,0 +1,19 @@
+.sobre-nosotros {
+    @include tablet{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 2rem;
+    }
+}
+
+.nosotros-texto {
+    blockquote{
+        font-size: 2rem;
+        font-weight: $black;
+        margin: 3rem 0 0 0;
+        padding: 1rem 0 3rem 0;
+    }
+    p{
+        margin: 0;
+    }
+}
