@@ -1,36 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bienes raices</title>
-    <link rel="stylesheet" href="build/css/app.css">
-</head>
-<body>
-    <header class="header">
-        <div class="contenedor contenido-header">
-            <div class="barra">
-                <a href="/" class="logo">
-                    <img src="src/img/logo.svg" alt="logo de bienes raices">
-                </a>
-    
-                <div class="mobile-menu">
-                    <img src="build/img/barras.svg" alt="icono menu responsive">
-                </div>
-
-                <div class="derecha">
-                    <img class="dark-mode-boton" src="build/img/dark-mode.svg" alt="icono de dark mode">
-                    <nav class="navegacion">
-                        <a href="nosotros.html">nosotros</a>
-                        <a href="anuncio.html">anuncios</a>
-                        <a href="blog.html">blog</a>
-                        <a href="contacto.html">contactos</a>
-                    </nav>
-                </div>
-            </div>
-        </div>
-    </header>
-
+<?php 
+    require 'includes/funciones.php';
+    incluirTemplate('header');
+?>
 
     <main class="contenedor seccion">
         <h1>Casas y Depas en Venta</h1>
@@ -60,7 +31,7 @@
                             <p>3</p>
                         </li>
                     </ul>
-                    <a href="anuncio.html" class="boton-amarillo-block">ver propiedad</a>
+                    <a href="anuncio.php" class="boton-amarillo-block">ver propiedad</a>
                 </div> <!--contenido-anuncio-->
             </div> <!--anuncio-->
 
@@ -88,7 +59,7 @@
                             <p>3</p>
                         </li>
                     </ul>
-                    <a href="anuncio.html" class="boton-amarillo-block">ver propiedad</a>
+                    <a href="anuncio.php" class="boton-amarillo-block">ver propiedad</a>
                 </div> <!--contenido-anuncio-->
             </div> <!--anuncio-->
             <div class="anuncio">
@@ -115,7 +86,7 @@
                             <p>3</p>
                         </li>
                     </ul>
-                    <a href="anuncio.html" class="boton-amarillo-block">ver propiedad</a>
+                    <a href="anuncio.php" class="boton-amarillo-block">ver propiedad</a>
                 </div> <!--contenido-anuncio-->
             </div> <!--anuncio-->
             <div class="anuncio">
@@ -142,7 +113,7 @@
                             <p>3</p>
                         </li>
                     </ul>
-                    <a href="anuncio.html" class="boton-amarillo-block">ver propiedad</a>
+                    <a href="anuncio.php" class="boton-amarillo-block">ver propiedad</a>
                 </div> <!--contenido-anuncio-->
             </div> <!--anuncio-->
             <div class="anuncio">
@@ -169,7 +140,7 @@
                             <p>3</p>
                         </li>
                     </ul>
-                    <a href="anuncio.html" class="boton-amarillo-block">ver propiedad</a>
+                    <a href="anuncio.php" class="boton-amarillo-block">ver propiedad</a>
                 </div> <!--contenido-anuncio-->
             </div> <!--anuncio-->
             <div class="anuncio">
@@ -196,23 +167,15 @@
                             <p>3</p>
                         </li>
                     </ul>
-                    <a href="anuncio.html" class="boton-amarillo-block">ver propiedad</a>
+                    <a href="anuncio.php" class="boton-amarillo-block">ver propiedad</a>
                 </div> <!--contenido-anuncio-->
             </div> <!--anuncio-->
         </div> <!--contenedor-anuncio-->
     </main>
 
-    <footer class="footer seccion">
-        <div class="contenedor contenido-footer">
-            <div class="navegacion">
-                <a href="nosotros.html">nosotros</a>
-                <a href="anuncio.html">anuncios</a>
-                <a href="blog.html">blog</a>
-                <a href="contacto.html">contactos</a>
-            </div>
-        </div>
-        <p class="copyright">Todos los derechos son reservados 2025 &copy;</p>
-    </footer>
+    <?php
+incluirTemplate('footer');
+?>
 
     <script src="build/js/bundle.min.js"></script>
 </body>
